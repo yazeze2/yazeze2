@@ -24,6 +24,6 @@ For a risk model, I ask how many relevant cases a team can find with the time it
 
 **Tools** · Python, SQL, scikit-learn, PyTorch, Hugging Face, SHAP and MLflow
 
-**Earlier research** · [Comparing LMS and NLMS filters for ECG signal processing](https://github.com/yazeze2/old_projects/tree/master/School_Projects/ECG_SIGNAL_Pre_Processing_Using_NLMS_LMS_Adaptive_Filters)
+**Earlier research** · [ECG signal denoising with LMS and NLMS adaptive filters](https://github.com/yazeze2/ecg-denoising-lms-nlms) · [Original 2019 commits](https://github.com/yazeze2/ecg-denoising-lms-nlms/commits/original-2019/)
 
 [LinkedIn](https://www.linkedin.com/in/yohannes-azeze-9184a070/) · [GitHub @yazeze2](https://github.com/yazeze2)
