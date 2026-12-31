@@ -2,7 +2,7 @@
 
 **Senior Data Scientist · Applied AI and Machine Learning Systems**
 
-[GitHub @yazeze2](https://github.com/yazeze2) · [LinkedIn](https://www.linkedin.com/in/yohannes-azeze-9184a070/)
+[Portfolio](https://yazeze2.github.io/) · [GitHub @yazeze2](https://github.com/yazeze2) · [LinkedIn](https://www.linkedin.com/in/yohannes-azeze-9184a070/)
 
 I build machine learning systems for healthcare risk modeling and fraud analytics. My work on provider risk helps healthcare teams decide which cases to review first when screening for fraud, waste and abuse.
 
