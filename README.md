@@ -1,54 +1,29 @@
 # Yohannes Azeze
 
-## Senior Data Scientist | Applied AI & ML Systems Architect
+**Senior Data Scientist · Applied AI and Machine Learning**
 
-I focus on applied AI, machine learning systems, and healthcare analytics. I build practical AI solutions that combine strong modeling, LLM-assisted workflows, retrieval-augmented generation (RAG), and evaluation-driven system design to solve complex business problems at scale. My work centers on turning ambiguous business problems into usable technical systems, particularly in healthcare and regulated environments where reliability, explainability, and operational constraints matter.
+I use machine learning to help healthcare teams prioritize cases for review, with a focus on provider risk and fraud, waste and abuse. I also work on retrieval-augmented generation (RAG) and ways to check the evidence behind an AI answer.
 
-## Current focus areas include:
-- Applied AI and LLM-assisted workflows
-- Retrieval-Augmented Generation (RAG) and evaluation
-- Decision-support and intelligence systems
-- Fraud / waste / abuse analytics
-- Provider risk and escalation modeling
-- Model monitoring and deployment-aware design
-- AI solutions for regulated healthcare environments
+## Selected projects
 
-## Core Tech Stack
-- **Languages:** Python, SQL
-- **ML / DL:** PyTorch, TensorFlow, scikit-learn
-- **LLMs / GenAI:** Hugging Face, vLLM, llama.cpp
-- **Evaluation / Explainability:** RAGAS, TruLens, SHAP
-- **AI Systems / MLOps:** LlamaIndex, LangChain, ChromaDB, Milvus, FastAPI, Streamlit, MLflow, Airflow
-- **Version Control / DevOps:** GitHub, Azure DevOps
+### [Finding near-duplicate photos with CLIP](https://github.com/yazeze2/image-dedupe-embeddings-based)
 
-## How I think about building
+Two photos can show the same moment even when their files differ. I use CLIP embeddings and cosine similarity to group visually similar photos within each month. The tool keeps one image per group, moves the others to a separate folder and logs each move for review.
 
-I build AI systems with a strong emphasis on model quality, evaluation rigor, practical system design, and business impact. I’m particularly interested in solutions that are technically strong, operationally useful, and built to perform reliably in complex environments.
+[Explore the Python pipeline](https://github.com/yazeze2/image-dedupe-embeddings-based/blob/main/src/deduper.py)
 
-- designing evaluation approaches that go beyond surface-level performance
-- balancing quality with latency, cost, and usability
-- turning prototypes into reliable internal tools
-- building with real-world constraints in mind, including messy data, limited compute, and regulated environment
+### [Medicare policy search](https://github.com/yazeze2/medicare-chat-assistant) · In progress
 
-## Active work (in progress)
-The following repositories are under active development and experimentation:
+How quickly can a local language model answer a question, and can a reader trace that answer to Medicare policy? I started by measuring inference time with llama.cpp and Transformers. The next step is to evaluate retrieval and check citations against the source text.
 
-- **[Medicare Chat Assistant (LLM + RAG)](https://github.com/yazeze2/medicare-chat-assistant):**
- A domain-specific RAG assistant for Medicare policy and claims content using open-source LLMs. The project focuses on retrieval design, chunking strategy, grounding, and evaluation for domain-specific question answering.
+[View the inference timing notebook](https://github.com/yazeze2/medicare-chat-assistant/blob/main/notebooks/01_initial_inference_latency_test.ipynb)
 
-- **[Image de-duplication for large photo libraries](https://github.com/yazeze2/image-dedupe-embeddings-based):**
- An embeddings-based system for identifying duplicate and near-duplicate images in large photo libraries. Built around CLIP embeddings, similarity scoring, and grouping logic, with an emphasis on scalable workflow design, auditability, and future extensibility.
+## How I evaluate models
 
-- **[Earnings Call Alerts (MVP)](https://github.com/yazeze2/earnings-call-alerts):**
- A Python-based alerting workflow for tracking earnings dates across a watchlist, detecting schedule changes, and sending automated reminders. Designed as a practical automation system with configurable state management and notification integration.
+For a risk model, I ask how many relevant cases a team can find with the time it has. For a retrieval system, I check whether the passages it finds justify the answer. I weigh those results against review workload, latency and cost.
 
-These repositories are intentionally iterative and will evolve as the approaches are validated.
+**Tools** · Python, SQL, scikit-learn, PyTorch, Hugging Face, SHAP and MLflow
 
-## Background note
-Earlier academic and exploratory projects (including signal processing and adaptive
-filtering concepts) are not highlighted here, as this profile emphasizes current
-focus areas and applied systems.
+**Earlier research** · [Comparing LMS and NLMS filters for ECG signal processing](https://github.com/yazeze2/old_projects/tree/master/School_Projects/ECG_SIGNAL_Pre_Processing_Using_NLMS_LMS_Adaptive_Filters)
 
-## Contact / links
-- GitHub: **yazeze2**
-- LinkedIn: [https://www.linkedin.com/in/yohannes-azeze-9184a070/]
+[LinkedIn](https://www.linkedin.com/in/yohannes-azeze-9184a070/) · [GitHub @yazeze2](https://github.com/yazeze2)
